@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - Municipalidad de Huanchaquito</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="all.min.css">
+</head>
+<body>
+
+
+    <!--CABECILLA-->
+    
+    <header>
+        <h1>Bienvenidos a la Municipalidad de Huanchaquito</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html#bienvenida">Inicio</a></li>
+                <li><a href="index.html#directorio">Directorio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Noticias</h1>
+            <p>Mantente informado sobre lo que acontece en nuestra comunidad</p>
+        </div>
+    </div>
+
+
+    <!-- CONTENIDO PRINCIPAL-->
+
+    <!--mini cabecera-->
+
+    <main class="noticias-pagina">
+        <div class="container">
+
+            <div class="filtros-noticias">
+                <button class="filtro-btn active" data-filtro="todas">Todas</button>
+                <button class="filtro-btn" data-filtro="eventos">Eventos</button>
+                <button class="filtro-btn" data-filtro="oficial">Oficial</button>
+                <button class="filtro-btn" data-filtro="obras">Obras</button>
+            </div>
+
+            <!--tarjetitas de las noticias-->
+
+            <div class="noticias-grid">
+
+                <article class="noticia-card" data-categoria="eventos">
+                    <div class="noticia-image">
+                        <img src="imagenes/talleres-verano.jpg" alt="Eventos de verano">
+                        <span class="noticia-fecha">15 Feb 2026</span>
+                    </div>
+                    <div class="noticia-content">
+                        <span class="noticia-categoria categoria-eventos">Eventos</span>
+                        <h3>Eventos de verano Huanchaquito</h3>
+                        <p>Gran temporada de actividades culturales, deportivas y recreativas para toda la familia en nuestras playa.</p>
+                        <a href="noticias-eventos-verano.html" class="noticia-link">Leer más</a>
+                    </div>
+                </article>
+
+                <article class="noticia-card" data-categoria="oficial">
+                    <div class="noticia-image">
+                        <img src="imagenes/ordenaza-municipal.jpg" alt="Ordenanza municipal">
+                        <span class="noticia-fecha">10 Feb 2026</span>
+                    </div>
+                    <div class="noticia-content">
+                        <span class="noticia-categoria categoria-oficial">Oficial</span>
+                        <h3>Ordenanza Municipal N°20-2025</h3>
+                        <p>Nueva ordenanza sobre el uso responsable de los espaciospúblicos.</p>
+                        <a href="#" class="noticia-link">Leer más</a>
+                    </div>
+                </article>
+
+                <article class="noticia-card" data-categoria="obras">
+                    <div class="noticia-image">
+                        <img src="imagenes/obra-municipal.jpg" alt="Obras públicas">
+                        <span class="noticia-fecha">05 Feb 2026</span>
+                    </div>
+                    <div class="noticia-content">
+                        <span class="noticia-categoria categoria-obras">Obras</span>
+                        <h3>Mejoras infraestructuras</h3>
+                        <p>Iniciamos trabajos de mejoramiento de las calles princiaples.</p>
+                        <a href="#" class="noticia-link">Leer más</a>
+                    </div>
+                </article>
+                
+            </div>
+        </div>
+    </main>
+
+    <!--PIECITO-->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="container">
+                <di class="footer-grid">
+                    <div class="footer-col">
+                        <h3>Municipalidad de Huanchaquito</h3>
+                        <p>Trabajando dia a dia por el desarrollo sostenible y el bienestar de nuestra comunidad costera.</p>
+
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com/municipalidadcphuanchaquito/" 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                class="red-social facebook" 
+                                aria-label="Facebook de la Municipalidad de Huanchaquito">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a> 
+                                
+                            <a href="https://www.instagram.com/municipalidadcp.huanchaquito" 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                class="red-social instagram"
+                                aria-label="Instagram de la Municipalidad de Huanchaquito">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+
+                            <a href="https://www.tiktok.com/@muni.huanchaquito1" 
+                                target="_blank" 
+                                rel="noopener noreferrer" 
+                                class="red-social tiktok" 
+                                aria-label="TikTok de la Municipalidad de Huanchaquito">
+                                    <i class="fab fa-tiktok"></i>
+                                </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Enlaces Rápidos</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html#bienvenida">Inicio</a></li>
+                            <li><a href="index.html#directorio">Directorio</a></li>
+                            <li><a href="index.html#servicios">Servicios</a></li>
+                            <li><a href="index.html#contacto">Contacto</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Contacto</h3>
+                        <ul class="footer-contact">
+                            <li> Mz. 5, Lote 1, Calle Abraham Valdelomar - Huanchaquito Alto</li>
+                            <li> (044) 349807</li>
+                            <li>municipalidadhuanchaquito@hotmail.com</li>
+                            <li>Lunes a Viernes: 8:00 AM - 1:00 PM / 2:00 PM - 5:00 PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Municipalidad del Centro Poblado Huanchaquito. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

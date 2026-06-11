@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Municipalidad de Huanchaquito</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenidos a la Municipalidad Huanchaquito</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html#bienvenida">Inicio</a></li>
+                <li><a href="index.html#directorio">Directorio</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1> Servicios Municipales </h1>
+            <p>Facilitamos tu vida con trámites ágiles y atención de calidad</p>
+        </div>
+    </div>
+
+    <!-- Buscador -->
+    <div class="buscador-tupa">
+        <div class="container">
+            <input type="text" id="buscador" placeholder="🔍 Buscar servicio" class="input-buscador">
+            <div class="resultados-contador" id="resultados-contador"></div>
+        </div>
+    </div>
+
+    <main class="servicio-pagina">
+        <div class="container">
+
+            <!-- ================================================= SECRETARIA GENERAL ================================================= -->
+            <div class="gerencia-section">
+                <div class="gerencia-header secretaria" id="secretaria">
+                    <div class="gerencia-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div>
+                        <h2>Secretaría General</h2>
+                        <p>Gestión documentaria, archivo y acceso a información pública</p>
+                    </div>
+                </div>
+
+                <div class="categorias-grid">
+                    <div class="categoria-card">
+                        <h3><i class="fas fa-info-circle"></i> Acceso a Información Pública</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="acceso informacion publica">
+                                <span class="servicio-nombre">Acceso a la información que produce o posee la Municipalidad Centro Poblado Huanchaquito</span>
+                                <div class="servicio-meta">
+                                    <span class="servicio-costo">💰 S/ 10.40</span>
+                                    <span class="servicio-plazo">⏱️ 7 días hábiles</span>
+                                </div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos">
+                                    <ul><li>Solicitud dirigida al personal designado</li><li>Nombres, apellidos, DNI, domicilio</li><li>Expresión concreta del pedido de información</li><li>Precisar forma de entrega (copia, CD, email)</li><li>Pago del costo de reproducción</li></ul>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3><i class="fas fa-archive"></i> Archivo y Documentos</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="busqueda documentos archivo">
+                                <span class="servicio-nombre">Búsqueda de documentos de archivo</span>
+                                <div class="servicio-meta">
+                                    <span class="servicio-costo">💰 S/ 22.20</span>
+                                    <span class="servicio-plazo">⏱️ 5 días hábiles</span>
+                                </div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Derecho de Pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="reactivacion expedientes abandono">
+                                <span class="servicio-nombre">Reactivación de expedientes o documentos del archivo declarado en abandono</span>
+                                <div class="servicio-meta">
+                                    <span class="servicio-costo">💰 S/ 22.20</span>
+                                    <span class="servicio-plazo">⏱️ 5 días hábiles</span>
+                                </div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Referencia del expediente</li><li>Adjuntar requisitos que motivaron el abandono</li><li>Derecho de Pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="retiro desglose documento">
+                                <span class="servicio-nombre">Retiro o desglose de documento que hubiera presentado el interesado de expediente en trámite o archivo</span>
+                                <div class="servicio-meta">
+                                    <span class="servicio-costo">💰 S/ 15.50</span>
+                                    <span class="servicio-plazo">⏱️ 5 días hábiles</span>
+                                </div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud indicando ubicación del documento</li><li>Exhibir DNI del solicitante</li><li>Derecho de Pago</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3><i class="fas fa-file-contract"></i> Certificados y Copias</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="certificado domiciliario">
+                                <span class="servicio-nombre">Certificado domiciliario</span>
+                                <div class="servicio-meta">
+                                    <span class="servicio-costo">💰 S/ 16.00</span>
+                                    <span class="servicio-plazo">⏱️ 5 días hábiles</span>
+                                </div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud indicando datos de identificación y domicilio</li><li>Exhibir DNI del solicitante</li><li>Copia de recibo de luz o agua</li><li>Derecho de Pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="copia tupa">
+                                <span class="servicio-nombre">Copia de Texto Único de Procedimientos Administrativo (TUPA)</span>
+                                <div class="servicio-meta">
+                                    <span class="servicio-costo">💰 S/ 15.50</span>
+                                    <span class="servicio-plazo">⏱️ 5 días hábiles</span>
+                                </div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Exhibir DNI del solicitante</li><li>Derecho de Pago</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3><i class="fas fa-id-card"></i> Reconocimientos y Carnets</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="reconocimiento aa hh organizaciones">
+                                <span class="servicio-nombre">Reconocimiento de AA.HH. y organizaciones de base</span>
+                                <div class="servicio-meta">
+                                    <span class="servicio-gratuito">🎁 GRATUITO</span>
+                                    <span class="servicio-plazo">⏱️ 30 días hábiles</span>
+                                </div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud dirigida al Alcalde</li><li>Copia simple de acta de fundación</li><li>Copia simple de relación de socios activos</li><li>Copia simple de DNI vigente de los integrantes de la Junta Directiva</li><li>Copia simple de declaración del libro de actas</li><li>Copia de Estatutos vigentes</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="carnet sanitario">
+                                <span class="servicio-nombre">Expedición de carnet sanitario</span>
+                                <div class="servicio-meta">
+                                    <span class="servicio-costo">💰 S/ 26.30</span>
+                                    <span class="servicio-plazo">⏱️ 15 días hábiles</span>
+                                </div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud dirigida al Alcalde</li><li>Copia de DNI vigente</li><li>Certificado de salud (sangre y esputo)</li><li>Fotografía tamaño carnet</li><li>Pago por derecho</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- =============================================== GERENCIA DE ADMINISTRACION TRIBUTARIA ===================================== -->
+            <div class="gerencia-section">
+                <div class="gerencia-header tributaria" id="tributaria">
+                    <div class="gerencia-icon">💰</div>
+                    <div>
+                        <h2>Gerencia de Administración Tributaria</h2>
+                        <p>Trámites tributarios, constancias, beneficios y recaudación</p>
+                    </div>
+                </div>
+
+                <div class="categorias-grid">
+                    <div class="categoria-card">
+                        <h3>🎁 Beneficios Tributarios</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="beneficio pensionistas">
+                                <span class="servicio-nombre">Beneficio tributario para pensionistas (deducción de 50 UIT de base imponible)</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Copia simple de la última boleta de pago como pensionista</li><li>Declaración de única propiedad</li><li>El predio debe estar destinado a vivienda</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="beneficio adulto mayor">
+                                <span class="servicio-nombre">Beneficio tributario para adulto mayor no pensionista (deducción de 50 UIT de base imponible)</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>DNI (acredita edad ≥60 años)</li><li>Declaración de única propiedad</li><li>El predio debe estar destinado a vivienda</li><li>Declaración jurada de ingresos (no exceder 1 UIT mensual)</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3>📋 Constancias Tributarias</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="constancia no adeudo">
+                                <span class="servicio-nombre">Constancia de no adeudo / Constancia de cumplimiento de obligación tributaria</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 13.00</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="constancia contribuyente">
+                                <span class="servicio-nombre">Constancia de contribuyente</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 13.00</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="constancia alcabala">
+                                <span class="servicio-nombre">Constancia de alcabala</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 13.00</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Copia fedateada de documento que acredite la transferencia del predio</li><li>Pago del Impuesto según valor de la propiedad</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="constancia impuesto predial">
+                                <span class="servicio-nombre">Constancia de impuesto predial</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 13.00</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="constancias diversas">
+                                <span class="servicio-nombre">Constancias diversas</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 13.00</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3>💳 Trámites Tributarios</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="devolucion pagos indebidos">
+                                <span class="servicio-nombre">Devolución de pagos indebidos</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ 5 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Medios probatorios pertinentes (recibo de pago que sustente el pago indebido)</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="compensacion deuda">
+                                <span class="servicio-nombre">Compensación de deuda tributaria</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ —</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Medios probatorios pertinentes</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="prescripcion deuda">
+                                <span class="servicio-nombre">Prescripción de deuda tributaria</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 52.20</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud de prescripción tributaria</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="reclamacion valores tributarios">
+                                <span class="servicio-nombre">Reclamación contra valores tributarios</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Escrito fundamentado con medios probatorios</li><li>Exhibición del DNI</li><li>Acreditar representación con poder</li><li>Acreditar pago de la deuda reclamada</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="descarga padron">
+                                <span class="servicio-nombre">Descarga a contribuyentes del padrón (dar de baja)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 13.00</span><span class="servicio-plazo">⏱️ —</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="declaracion jurada sustitutoria">
+                                <span class="servicio-nombre">Declaración jurada sustitutoria</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Formulario de Declaración Jurada HR y PU, PR debidamente llenados</li><li>Copia fedateada de documento que acredite la propiedad</li><li>Pago del Impuesto según valor de la propiedad</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="inscripcion nuevos contribuyentes">
+                                <span class="servicio-nombre">Inscripción de nuevos contribuyentes</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 Desde S/ 10.40</span><span class="servicio-plazo">⏱️ —</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Formulario de Declaración Jurada HR y PU, PR</li><li>Copia fedateada de documento que acredite la propiedad</li><li>Memoria descriptiva</li><li>Plano de ubicación, localización</li><li>Pago de derecho</li><li>Inspección ocular</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="duplicado declaracion jurada">
+                                <span class="servicio-nombre">Duplicado de declaración jurada de impuesto predial y otros</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 13.00</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="aplazamiento fraccionamiento">
+                                <span class="servicio-nombre">Aplazamiento y/o fraccionamiento de deudas tributarias y no tributarias</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud de aplazamiento y/o fraccionamiento</li><li>Recibo de pago del % de la deuda mínima</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================================== GERENCIA DE DESARROLLO ECONOMICO LOCAL ======================================== -->
+            <div class="gerencia-section">
+                <div class="gerencia-header economico" id="economico">
+                    <div class="gerencia-icon">📈</div>
+                    <div>
+                        <h2>Gerencia de Desarrollo Económico Local</h2>
+                        <p>Licencias de funcionamiento y autorizaciones comerciales</p>
+                    </div>
+                </div>
+
+                <div class="categorias-grid">
+                    <div class="categoria-card">
+                        <h3>🏪 Licencias de Funcionamiento</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="licencia funcionamiento hasta 100m2">
+                                <span class="servicio-nombre">Licencia de funcionamiento: establecimientos con área hasta 100 m² (con ITSE básica ex-post)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 105.00</span><span class="servicio-plazo">⏱️ 15 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Formato de solicitud con declaración jurada</li><li>Copia de vigencia de poder</li><li>Indicación del comprobante de pago</li><li>Declaración Jurada de Observancia de Condiciones de Seguridad</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="licencia funcionamiento 100 a 500m2">
+                                <span class="servicio-nombre">Licencia de funcionamiento: establecimientos con área de más de 100 m² hasta 500 m² (con ITSE básica ex-ante)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 130.40</span><span class="servicio-plazo">⏱️ 15 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Formato de solicitud con declaración jurada</li><li>Copia de vigencia de poder</li><li>Indicación del comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="licencia funcionamiento mas 500m2">
+                                <span class="servicio-nombre">Licencia de funcionamiento: establecimientos que requieren ITSE de detalle o multidisciplinaria (más de 500 m²)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 325.90</span><span class="servicio-plazo">⏱️ 15 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Formato de solicitud con declaración jurada</li><li>Copia de vigencia de poder</li><li>Certificado de Seguridad en Edificaciones de Detalle o Multidisciplinaria</li><li>Indicación del comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="licencia mercados">
+                                <span class="servicio-nombre">Licencia de funcionamiento: mercados de abastos, galerías comerciales y centros comerciales (licencia corporativa)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 130.40</span><span class="servicio-plazo">⏱️ 15 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Formato de solicitud con declaración jurada</li><li>Copia de vigencia de poder</li><li>Certificado de Seguridad en Edificaciones de Detalle</li><li>Indicación del comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="cese actividades">
+                                <span class="servicio-nombre">Cese de actividades (licencias de funcionamiento y autorizaciones conjuntas)</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud simple indicando nombre del titular, N° de licencia y fecha de cese</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3>🎪 Autorizaciones Comerciales</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="autorizacion comercio via publica">
+                                <span class="servicio-nombre">Autorización para comercio en vía pública</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 65.35</span><span class="servicio-plazo">⏱️ 3 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud dirigida al Alcalde</li><li>Exhibir DNI y/o copia de vigencia de poder</li><li>Plano de ubicación</li><li>Acta de compromiso</li><li>Comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="autorizacion espectaculos">
+                                <span class="servicio-nombre">Autorización temporal de espectáculos y/o eventos no deportivos</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 130.40</span><span class="servicio-plazo">⏱️ 3 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Exhibir DNI y/o poder</li><li>Copia de carta de coordinación con la Gobernación</li><li>Copia de póliza de seguros</li><li>Certificado de Inspección Técnica de Seguridad en Edificaciones vigente</li><li>Derecho de Pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="autorizacion bingos rifas">
+                                <span class="servicio-nombre">Autorización temporal para la realización de bingos, rifas, sorteos y similares</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 65.35</span><span class="servicio-plazo">⏱️ 3 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud dirigida</li><li>Exhibir DNI</li><li>Constancia de Inspección Técnica de Seguridad en Edificaciones o VISE</li><li>Derecho de pago correspondiente</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="autorizacion toldos">
+                                <span class="servicio-nombre">Autorización por instalación de toldos</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 65.35</span><span class="servicio-plazo">⏱️ 3 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud dirigida</li><li>Exhibir DNI</li><li>Constancia de Inspección Técnica de Seguridad en Edificaciones o VISE</li><li>Derecho de pago</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3>🌱 Servicios Ambientales</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="tala poda arboles">
+                                <span class="servicio-nombre">Autorización para talar o podar árboles</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 65.35</span><span class="servicio-plazo">⏱️ 3 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud dirigida</li><li>Exhibir DNI</li><li>Croquis de ubicación</li><li>Compromiso de sembrar otro árbol</li><li>Derecho de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="manejo residuos solidos">
+                                <span class="servicio-nombre">Autorización para manejo de residuos sólidos</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 65.35</span><span class="servicio-plazo">⏱️ 3 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Copia simple de la ficha registral de la organización de recicladores</li><li>Exhibir DNI del representante legal</li><li>Lista de Padrón de socios</li><li>Derecho de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="lavado autos via publica">
+                                <span class="servicio-nombre">Autorización para lavar autos en vía pública</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 65.35</span><span class="servicio-plazo">⏱️ 3 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud</li><li>Exhibir DNI</li><li>Croquis de ubicación</li><li>Derecho de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="acopio residuos">
+                                <span class="servicio-nombre">Autorización para acopio de residuos sólidos</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 65.35</span><span class="servicio-plazo">⏱️ 3 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud dirigida</li><li>Exhibir DNI</li><li>Constancia de Inspección Técnica de Seguridad en Edificaciones o VISE</li><li>Derecho de pago</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ======================================= REGISTRO CIVIL ==================================================== -->
+            <div class="gerencia-section">
+                <div class="gerencia-header civil" id="registrocivil">
+                    <div class="gerencia-icon">👶</div>
+                    <div>
+                        <h2>Registro Civil</h2>
+                        <p>Inscripciones, matrimonios, defunciones, reconocimientos y certificados</p>
+                    </div>
+                </div>
+
+                <div class="categorias-grid">
+                    <div class="categoria-card">
+                        <h3>👶 Inscripciones de Nacimiento</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="inscripcion nacimiento ordinaria">
+                                <span class="servicio-nombre">Inscripción ordinaria de nacimiento</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Certificado de Nacido Vivo (original)</li><li>Exhibir el DNI de/los declarante/s</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="inscripcion nacimiento extemporanea">
+                                <span class="servicio-nombre">Inscripción extemporánea de nacimiento</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud con Declaración Jurada</li><li>Certificado de Nacido vivo o Partida de Bautismo</li><li>Exhibir DNI del(os) declarante(s) y testigos</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="inscripcion nacimiento exterior">
+                                <span class="servicio-nombre">Inscripción de hijos de padres peruanos nacidos en el exterior</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Documento que pruebe el nacimiento traducido oficialmente</li><li>Original de la Partida de Nacimiento legalizada</li><li>DNI del padre o madre</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3>💑 Matrimonios</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="matrimonio ordinario">
+                                <span class="servicio-nombre">Matrimonio ordinario (en local municipal - horario oficina)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 143.10</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud dirigida al Alcalde</li><li>Copia simple de Partida de Nacimiento</li><li>Copia simple de DNI de contrayentes y testigos</li><li>Declaración Jurada de Estado Civil</li><li>Certificado Médico</li><li>Publicación del Edicto Matrimonial</li><li>Derecho de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="matrimonio comunitario">
+                                <span class="servicio-nombre">Matrimonio comunitario</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 105.00</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud dirigida al Alcalde</li><li>Copia simple de Partida de Nacimiento</li><li>Copia simple de DNI de contrayentes y testigos</li><li>Declaración Jurada de Estado Civil</li><li>Certificado Médico</li><li>Derecho de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="matrimonio extranjero">
+                                <span class="servicio-nombre">Matrimonio celebrado en el extranjero</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 105.00</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud con Declaración Jurada</li><li>Acta de Matrimonio legalizada y traducida</li><li>Exhibir DNI del cónyuge peruano</li><li>Certificado Domiciliario</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3>🪦 Defunciones</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="defuncion ordinaria">
+                                <span class="servicio-nombre">Inscripción ordinaria de defunción</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Certificado de Defunción firmado por profesional competente</li><li>DNI del fallecido o Declaración Jurada de pérdida</li><li>Exhibir el DNI del declarante</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="defuncion violenta">
+                                <span class="servicio-nombre">Inscripción por muerte violenta</span>
+                                <div class="servicio-meta"><span class="servicio-gratuito">🎁 GRATUITO</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Certificado de Defunción con firma del médico legista</li><li>Oficio de fiscal provincial o parte policial</li><li>Certificado o protocolo de necropsia</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3>📝 Rectificaciones y Certificados</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="anotaciones marginales">
+                                <span class="servicio-nombre">Anotaciones marginales en partidas</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 13.00</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud con Declaración Jurada</li><li>Derecho de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="copia certificada">
+                                <span class="servicio-nombre">Copia certificada de inscripciones</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 13.00</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud indicando fecha o nombre del interesado</li><li>Derecho de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="constancia negativa">
+                                <span class="servicio-nombre">Constancia negativa de inscripciones</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 13.00</span><span class="servicio-plazo">⏱️ Automático</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud dirigida al Registro Civil</li><li>Derecho de pago</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================= GERENCIA DE DESARROLLO URBANO Y TRANSPORTE ====================================== -->
+            <div class="gerencia-section">
+                <div class="gerencia-header urbano" id="urbano">
+                    <div class="gerencia-icon">🏗️</div>
+                    <div>
+                        <h2>Gerencia de Desarrollo Urbano y Transporte</h2>
+                        <p>Licencias de edificación, habilitaciones urbanas y autorizaciones</p>
+                    </div>
+                </div>
+
+                <div class="categorias-grid">
+                    <div class="categoria-card">
+                        <h3>🏠 Licencias de Edificación</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="licencia edificacion modalidad a">
+                                <span class="servicio-nombre">Licencia de edificación modalidad A - Vivienda unifamiliar (hasta 120 m² construidos)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 159.00</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>FUE debidamente suscrito</li><li>Documentación que acredite derecho a edificar</li><li>Vigencia de poder (personas jurídicas)</li><li>Comprobante de pago</li><li>Planos de arquitectura, estructuras e instalaciones</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="licencia edificacion modalidad b">
+                                <span class="servicio-nombre">Licencia de edificación modalidad B - Multifamiliar (no mayor a 5 pisos, máx 3,000 m²)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 168.92</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>FUE suscrito por solicitante y profesionales</li><li>Documentación que acredite derecho a edificar</li><li>Declaración Jurada de habilitación profesional</li><li>Certificado de factibilidad de servicios</li><li>Planos de arquitectura, estructuras, instalaciones</li><li>Estudio de Mecánica de Suelos</li><li>Comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="conformidad obra">
+                                <span class="servicio-nombre">Conformidad de obra y declaratoria de edificación sin variaciones</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 147.29</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>FUE - Conformidad de Obra</li><li>Documentación que acredite derecho a edificar</li><li>Copia de planos aprobados</li><li>Declaración jurada del profesional responsable</li><li>Comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="prorroga licencia">
+                                <span class="servicio-nombre">Prórroga de la licencia de edificación</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 50.00</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud firmada por el solicitante</li><li>Copia del documento que acredite el número de licencia</li><li>Solicitar dentro de los 30 días anteriores al vencimiento</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3>🗺️ Habilitaciones Urbanas</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="independizacion predio rustico">
+                                <span class="servicio-nombre">Independización o parcelación de predio rústico</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 168.70</span><span class="servicio-plazo">⏱️ 7 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>FUHU por triplicado</li><li>Acreditar representación si no es propietario</li><li>Vigencia de poder (personas jurídicas)</li><li>Certificado de zonificación y vías</li><li>Declaraciones juradas</li><li>Documentación técnica (planos y memoria descriptiva)</li><li>Pago de derecho</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="subdivision lote urbano">
+                                <span class="servicio-nombre">Subdivisión de lote urbano</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 148.32</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Formulario por triplicado</li><li>Acreditar representación</li><li>Declaración jurada de habilitación profesional</li><li>Documentación técnica (planos y memoria descriptiva)</li><li>Comprobante de pago</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="categoria-card">
+                        <h3>📋 Certificados Urbanísticos</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="certificado parametros urbanisticos">
+                                <span class="servicio-nombre">Certificado de parámetros urbanísticos y edificatorios</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 60.77</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud simple</li><li>Comprobante de pago</li><li>Esquema de ubicación - localización</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="constancia posesion">
+                                <span class="servicio-nombre">Constancia de posesión</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 76.26</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud simple</li><li>Comprobante de pago</li><li>Plano de ubicación</li><li>Acta de verificación de posesión efectiva</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="certificado negativo catastro">
+                                <span class="servicio-nombre">Certificado negativo de catastro</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 38.63</span><span class="servicio-plazo">⏱️ 30 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud simple</li><li>Comprobante de pago</li><li>Memoria descriptiva</li><li>Plano de ubicación</li><li>Plano perimétrico con coordenadas UTM</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- =================================== SUBGERENCIA DE GESTIÓN DE RIESGO Y DEFENSA CIVIL ====================================== -->
+            <div class="gerencia-section">
+                <div class="gerencia-header defensa" id="defensacivil">
+                    <div class="gerencia-icon">🚨</div>
+                    <div>
+                        <h2>Subgerencia de Gestión de Riesgo y Defensa Civil</h2>
+                        <p>Inspecciones Técnicas de Seguridad en Edificaciones (ITSE) y eventos públicos</p>
+                    </div>
+                </div>
+
+                <div class="categorias-grid">
+                    <div class="categoria-card">
+                        <h3>🔍 Inspecciones Técnicas de Seguridad (ITSE)</h3>
+                        <ul class="servicios-lista">
+                            <li class="servicio-item" data-nombre="itse ex post riesgo bajo medio">
+                                <span class="servicio-nombre">ITSE Básica - Ex Post (establecimientos de riesgo bajo o medio)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 280.00</span><span class="servicio-plazo">⏱️ 7 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud de ITSE</li><li>Reporte del nivel de riesgo</li><li>Declaración jurada de cumplimiento de condiciones de seguridad</li><li>Comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="itse ex ante riesgo alto">
+                                <span class="servicio-nombre">ITSE - Ex Ante (establecimientos de riesgo alto)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 610.00</span><span class="servicio-plazo">⏱️ 7 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud de ITSE</li><li>Reporte del nivel de riesgo</li><li>Croquis de ubicación</li><li>Plano de arquitectura</li><li>Plano de distribución eléctrica</li><li>Certificado de puesta a tierra</li><li>Plan de Seguridad</li><li>Comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="itse ex ante riesgo muy alto">
+                                <span class="servicio-nombre">ITSE - Ex Ante (establecimientos de riesgo muy alto)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 780.00</span><span class="servicio-plazo">⏱️ 7 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud de ITSE</li><li>Reporte del nivel de riesgo</li><li>Documentos técnicos completos</li><li>Plan de Seguridad</li><li>Comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="itse previa evento">
+                                <span class="servicio-nombre">Inspección técnica previa a eventos públicos (hasta 3000 espectadores)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 206.00</span><span class="servicio-plazo">⏱️ 7 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud de inspección</li><li>Plano de ubicación</li><li>Plano de arquitectura</li><li>Plano de señalización y rutas de evacuación</li><li>Planos de diagramas eléctricos</li><li>Plan de seguridad</li><li>Protocolos de equipos de extintores</li><li>Comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="levantamiento observaciones itse">
+                                <span class="servicio-nombre">Levantamiento de observaciones ITSE</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 51.50</span><span class="servicio-plazo">⏱️ 7 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud de levantamiento de observaciones</li><li>Comprobante de pago</li></ul></div>
+                            </li>
+                            <li class="servicio-item" data-nombre="duplicado certificado itse">
+                                <span class="servicio-nombre">Duplicado del Certificado de Inspección Técnica de Seguridad (ITSE)</span>
+                                <div class="servicio-meta"><span class="servicio-costo">💰 S/ 25.75</span><span class="servicio-plazo">⏱️ 2 días hábiles</span></div>
+                                <button class="btn-requisitos">📋 Ver requisitos</button>
+                                <div class="requisitos-ocultos"><ul><li>Solicitud con declaración jurada</li><li>Comprobante de pago</li></ul></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Box -->
+            <div class="cta-box">
+                <h3>¿Necesitas ayuda con algún trámite?</h3>
+                <p>Nuestro equipo está listo para atenderte</p>
+                <div class="cta-buttons">
+                    <a href="index.html#contacto" class="cta-btn">Contáctanos</a>
+                    <a href="tel:(044)-349807" class="cta-btn"> Llamar</a>
+                    <a href="index.html#directorio" class="cta-btn"> Directorio</a>
+                </div>
+                <p class="cta-info">
+                    Mz. 5, Lote 1, Calle Abraham Valdelomar - Huanchaquito Alto<br>
+                    Lunes a Viernes: 8:00 AM - 1:00 PM / 2:00 PM - 5:00 PM
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h3>Municipalidad de Huanchaquito</h3>
+                        <p>Trabajando día a día por el desarrollo sostenible y el bienestar de nuestra comunidad costera.</p>
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com/municipalidadcphuanchaquito/" target="_blank" class="red-social facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/municipalidadcp.huanchaquito" target="_blank" class="red-social instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.tiktok.com/@muni.huanchaquito1" target="_blank" class="red-social tiktok"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Enlaces Rápidos</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html#bienvenida">Inicio</a></li>
+                            <li><a href="index.html#directorio">Directorio</a></li>
+                            <li><a href="noticias.html">Noticias</a></li>
+                            <li><a href="index.html#contacto">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Contacto</h3>
+                        <ul class="footer-contact">
+                            <li>Mz. 5, Lote 1, Calle Abraham Valdelomar - Huanchaquito Alto</li>
+                            <li>(044) 349807</li>
+                            <li>municipalidadhuanchaquito@hotmail.com</li>
+                            <li>Lunes a Viernes: 8:00 AM - 1:00 PM / 2:00 PM - 5:00 PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Municipalidad del Centro Poblado Huanchaquito, Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
